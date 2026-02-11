@@ -1,0 +1,22 @@
+Источники контента:
+
+1. Тексты:
+   - Сгенерированы с помощью AI на основе типичных сайтов производителей пластиковой посуды.
+   - Описания товаров и услуг являются вымышленными и служат для демонстрации верстки.
+
+2. Изображения:
+   - Все изображения в папке img/ являются заглушками (placeholders), сгенерированными с помощью сервиса placehold.co или взяты с бесплатных фотостоков (Unsplash/Pexels) для демонстрационных целей.
+   - hero.jpg - https://source.unsplash.com/random/1920x1080/?factory,plastic
+   - cups.jpg - https://source.unsplash.com/random/800x600/?plastic-cup
+   - plates.jpg - https://source.unsplash.com/random/800x600/?plastic-plate
+   - containers.jpg - https://source.unsplash.com/random/800x600/?food-container
+   - about_factory.jpg - https://source.unsplash.com/random/800x600/?industrial,factory
+   - service_prod.jpg - https://source.unsplash.com/random/600x400/?manufacturing
+   - service_custom.jpg - https://source.unsplash.com/random/600x400/?branding
+   - service_design.jpg - https://source.unsplash.com/random/600x400/?3d-model
+   - service_pack.jpg - https://source.unsplash.com/random/600x400/?packaging
+   - port1.jpg ... port6.jpg - https://source.unsplash.com/random/600x400/?disposable-tableware
+
+3. Библиотеки:
+   - Bootstrap 5.3.0 (CDN)
+   - Bootstrap Icons 1.10.0 (CDN)
